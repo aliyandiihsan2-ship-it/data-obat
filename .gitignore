@@ -1,0 +1,9 @@
+# Mengabaikan folder virtual environment
+.venv/
+env/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
